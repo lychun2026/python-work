@@ -1,0 +1,5 @@
+from country_function import country_info
+def test():
+    """能否正确处理像China Beijing 1.4billion这样的输入？"""
+    c_i=country_info('China','Beijing','1.4billion')
+    assert c_i=='China Beijing 1.4billion'
